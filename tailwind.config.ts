@@ -16,7 +16,8 @@ const config: Config = {
         jade: "#1d5c55"
       },
       boxShadow: {
-        warm: "0 22px 80px rgba(23, 19, 16, 0.16)"
+        warm: "0 22px 80px rgba(23, 19, 16, 0.16)",
+        lift: "0 14px 40px rgba(23, 19, 16, 0.12)"
       }
     }
   },

@@ -48,7 +48,7 @@ export function ReportActions({ report }: { report: FortuneReport }) {
   }
 
   return (
-    <div className="flex flex-wrap gap-3">
+    <div className="flex w-full flex-wrap gap-3 sm:w-auto sm:justify-end">
       <button onClick={() => window.print()} className="icon-button" title="保存为 PDF 或打印">
         <Printer className="h-4 w-4" />
         <span>保存</span>
